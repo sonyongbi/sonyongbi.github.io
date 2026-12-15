@@ -4,8 +4,8 @@ name_ko: "손용비"
 position: "Master's Student"
 affiliation: "Graduate School of Information Security, KAIST"
 email: "sonyongbi@kaist.ac.kr"
-photo: "/images/profile.webp"   # remove this line to show no picture
-photo_alt: "The Big Dipper in a dark blue night sky"
+photo: "/images/profile.jpg"   # remove this line to show no picture
+photo_alt: "Hand-drawn Christmas doodles: a bow, gingerbread man, candy cane, mitten, bell, hearts, wreath and stars"
 description: "Yongbi Son (손용비), master's student in the Graduate School of Information Security at KAIST."
 
 # ---- Deployment: set these before publishing ----
