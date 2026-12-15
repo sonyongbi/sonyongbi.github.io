@@ -82,8 +82,9 @@ a:focus-visible {
     display: block;
     flex: none;
     width: var(--photo-size);
-    height: auto;
-    border-radius: var(--photo-radius);
+    height: var(--photo-size);
+    object-fit: cover;
+    object-position: 60% 50%;   /* which part stays visible in the square */
 }
 @media (max-width: 600px) {
     .profile {
