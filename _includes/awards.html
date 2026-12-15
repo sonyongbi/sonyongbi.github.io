@@ -1,0 +1,11 @@
+<ul class="entries">
+{% for item in site.data.awards %}
+  <li class="entry">
+    <span class="entry-date">{{ item.date }}</span>
+    <div>
+      <div class="entry-title">{{ item.title }}</div>
+      <div class="entry-note">{{ item.organization }}</div>
+    </div>
+  </li>
+{% endfor %}
+</ul>

@@ -1,0 +1,29 @@
+# ---- Profile (shown at the top of the page) ----
+title: "Yongbi Son"
+name_ko: "손용비"
+position: "Master's Student"
+affiliation: "Graduate School of Information Security, KAIST"
+email: "sonyongbi@kaist.ac.kr"
+photo: "/images/profile.jpg"   # remove this line to show no picture
+photo_alt: "The Big Dipper in a purple night sky"
+description: "Yongbi Son (손용비), master's student in the Graduate School of Information Security at KAIST."
+
+# ---- Deployment: set these before publishing ----
+# User site    (repository USERNAME.github.io): url "https://USERNAME.github.io", baseurl ""
+# Project site (any other repository name):     url "https://USERNAME.github.io", baseurl "/REPOSITORY"
+url: "https://sonyongbi.github.io"
+baseurl: ""
+
+# ---- Build ----
+markdown: kramdown
+theme: null
+sass:
+  style: compressed
+  sass_dir: _sass
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - vendor

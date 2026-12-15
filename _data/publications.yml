@@ -1,0 +1,16 @@
+# Newest first. "authors" and "venue" accept Markdown; wrap your own name in **...**.
+# Links: use a full URL, or a path inside this project such as /bibtex/file.bib.
+- title: "Who Enforces CSP Correctly? Automated CSP Bug Discovery and Specification-Guided Validation (to appear)"
+  authors: "Changoo Lee, **Yongbi Son** (co-leading author), Sanghyun Hong, and Sooel Son"
+  venue: "36th USENIX Security Symposium (**USENIX Security 2027**)"
+
+- title: "AgentBreaker: Evaluating Context-Aware Indirect Prompt Injection Risks in Modern Web Agents"
+  authors: "**Yongbi Son**, Changoo Lee (co-leading author), Dongwon Shin, Byoungyoung Lee, Sanghyun Hong, and Sooel Son"
+  venue: "35th ACM SIGSOFT International Symposium on Software Testing and Analysis (**ISSTA 2026**)"
+  links:
+    - name: "Paper"
+      url: "https://dl.acm.org/doi/10.1145/3832165"
+    - name: "BibTeX"
+      url: "/bibtex/son-issta26.bib"
+    - name: "Code"
+      url: "https://github.com/WSP-LAB/AgentBreaker"

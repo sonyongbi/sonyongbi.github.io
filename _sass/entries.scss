@@ -1,0 +1,75 @@
+/*
+ * Education, Publications and Awards lists
+ */
+
+.entries,
+.publications {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.entry {
+    display: grid;
+    grid-template-columns: var(--date-width) minmax(0, 1fr);
+    column-gap: 20px;
+    align-items: baseline;
+}
+.entry + .entry,
+.publication + .publication {
+    margin-top: var(--entry-gap);
+}
+.entry-date {
+    color: var(--color-muted);
+    font-size: var(--font-size-small);
+    font-variant-numeric: tabular-nums;
+}
+.entry-title {
+    color: var(--color-heading);
+    font-size: var(--font-size-entry-title);
+    font-weight: var(--weight-heading);
+    line-height: 1.5;
+}
+.entry-detail,
+.entry-note {
+    font-size: var(--font-size-small);
+
+    /* Lighter than the entry title, so the title stands out first */
+    strong {
+        color: inherit;
+        font-weight: var(--weight-medium);
+    }
+}
+.entry-note {
+    color: var(--color-muted);
+}
+.publication .entry-title {
+    font-size: var(--font-size-publication-title);
+}
+.publication-authors {
+    font-size: var(--font-size-publication-authors);
+    margin-top: 2px;
+    font-style: italic;
+
+    strong {
+        color: var(--color-heading);
+        font-weight: var(--weight-heading);
+    }
+}
+.publication-venue strong {
+    color: var(--color-venue);
+}
+.publication-links {
+    margin-top: 2px;
+    font-size: var(--font-size-small);
+
+    a {
+        margin-right: 14px;
+    }
+}
+
+/* Dates move above the text on small screens */
+@media (max-width: 600px) {
+    .entry {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

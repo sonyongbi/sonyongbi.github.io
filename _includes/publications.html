@@ -1,0 +1,13 @@
+<ul class="publications">
+{% for pub in site.data.publications %}
+  <li class="publication">
+    <div class="entry-title">{{ pub.title }}</div>
+    <div class="entry-detail publication-authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+    <div class="entry-note publication-venue">{{ pub.venue | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+    {% if pub.links %}<div class="publication-links">
+      {% for link in pub.links %}{% assign first = link.url | slice: 0 %}<a href="{% if first == '/' %}{{ link.url | relative_url }}{% else %}{{ link.url }}{% endif %}">{{ link.name }}</a>
+      {% endfor %}
+    </div>{% endif %}
+  </li>
+{% endfor %}
+</ul>

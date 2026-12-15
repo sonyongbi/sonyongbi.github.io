@@ -1,0 +1,19 @@
+.content {
+    h2 {
+        margin: var(--section-gap) 0 var(--heading-gap);
+        color: var(--color-accent);
+        font-size: var(--font-size-section);
+        font-weight: var(--weight-heading);
+        line-height: 1.35;
+    }
+    p {
+        margin: 0 0 1em;
+    }
+    p:last-child {
+        margin-bottom: 0;
+    }
+    strong {
+        color: var(--color-heading);
+        font-weight: var(--weight-heading);
+    }
+}
