@@ -51,12 +51,12 @@
     font-style: italic;
 
     strong {
-        color: var(--color-heading);
+        color: var(--color-highlight);
         font-weight: var(--weight-heading);
     }
 }
 .publication-venue strong {
-    color: var(--color-venue);
+    color: var(--color-highlight);
     font-weight: var(--weight-heading);
 }
 .publication-links {
