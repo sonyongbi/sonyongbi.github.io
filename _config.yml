@@ -8,6 +8,9 @@ photo: "/images/profile.jpg"   # remove this line to show no picture
 photo_alt: "my love"
 description: "Yongbi Son (손용비), master's student in the Graduate School of Information Security at KAIST."
 
+# ---- Visit statistics (GoatCounter); remove this line to turn them off ----
+goatcounter: "sonyongbi"
+
 # ---- Deployment: set these before publishing ----
 # User site    (repository USERNAME.github.io): url "https://USERNAME.github.io", baseurl ""
 # Project site (any other repository name):     url "https://USERNAME.github.io", baseurl "/REPOSITORY"
