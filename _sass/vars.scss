@@ -27,6 +27,7 @@
     --color-highlight: #5b3fa6;   /* my name and conference names in Publications */
     --color-link: #44698c;
     --color-link-underline: #c3d0dc;
+    --color-rule: #e9e9ec;   /* thin lines between sections */
 
     /* Widths */
     --content-width: 800px;
@@ -37,7 +38,8 @@
     --page-padding-x: 20px;
     --page-padding-top: 72px;
     --page-padding-bottom: 56px;
-    --section-gap: 46px;
+    --section-gap: 40px;        /* space above each line */
+    --section-line-gap: 30px;   /* space between the line and the section title */
     --heading-gap: 14px;
     --entry-gap: 20px;
 }
@@ -51,6 +53,7 @@
         --font-size-section: 22px;
         --page-padding-top: 44px;
         --page-padding-bottom: 40px;
-        --section-gap: 40px;
+        --section-gap: 34px;
+        --section-line-gap: 26px;
     }
 }
